@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дарья Агафонова — практики, ретриты, стояние на гвоздях</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo">Дарья Агафонова</a>
+    <nav class="nav__links">
+      <a href="#services">Практики</a>
+      <a href="#retreat">Ретрит</a>
+      <a href="#about">Обо мне</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <a href="#contact" class="nav__cta">Записаться</a>
+    <button class="nav__burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav__mobile" id="mobileNav">
+    <a href="#services">Практики</a>
+    <a href="#retreat">Ретрит</a>
+    <a href="#about">Обо мне</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contact" class="nav__mobile-cta">Записаться</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__media">
+    <img src="assets/main.png" alt="Дарья Агафонова в светлой студии для практик, у окна" />
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__fade" aria-hidden="true"></div>
+  </div>
+  <div class="hero__text">
+    <p class="eyebrow">Тело · тишина · опора</p>
+    <h1 class="hero__title">Возвращаю людей<br>в контакт<span class="ital"> с собой</span></h1>
+    <svg class="breath-line" viewBox="0 0 220 24" fill="none" aria-hidden="true">
+      <path d="M2 12C20 2, 38 2, 56 12C74 22, 92 22, 110 12C128 2, 146 2, 164 12C182 22, 200 22, 218 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <p class="hero__sub">Персональная и групповая работа, телесные практики и выездные ретриты для тех, кто устал жить на автомате и хочет почувствовать землю под ногами — буквально.</p>
+    <div class="hero__actions">
+      <a href="#contact" class="btn btn--primary">Записаться на консультацию</a>
+      <a href="#retreat" class="btn btn--ghost">Смотреть ближайший ретрит</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust">
+  <div class="trust__item">
+    <span class="trust__num">9 лет</span>
+    <span class="trust__label">практики и сопровождения</span>
+  </div>
+  <div class="trust__divider" aria-hidden="true"></div>
+  <div class="trust__item">
+    <span class="trust__num">600+</span>
+    <span class="trust__label">человек на ретритах</span>
+  </div>
+  <div class="trust__divider" aria-hidden="true"></div>
+  <div class="trust__item">
+    <span class="trust__num">14</span>
+    <span class="trust__label">выездов в год</span>
+  </div>
+  <div class="trust__divider" aria-hidden="true"></div>
+  <div class="trust__item">
+    <span class="trust__num">1:1</span>
+    <span class="trust__label">и малые группы</span>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section__head">
+    <p class="eyebrow">Формы работы</p>
+    <h2>Четыре пути<span class="ital"> к одному месту</span></h2>
+    <p class="section__sub">Можно прийти за разговором, можно за телесным опытом — выберите то, что откликается сейчас.</p>
+  </div>
+
+  <div class="services__grid">
+    <article class="service-card">
+      <div class="service-card__icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><circle cx="11" cy="11" r="4.2" stroke="currentColor" stroke-width="1.5"/><circle cx="22" cy="13" r="3.2" stroke="currentColor" stroke-width="1.5"/><path d="M3 26c0-4.4 3.6-7.4 8-7.4s8 3 8 7.4" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 19.6c3.6.2 6.5 2.8 6.5 6.4" stroke="currentColor" stroke-width="1.5"/></svg>
+      </div>
+      <h3>Групповые консультации</h3>
+      <p>Малые круги до 8 человек. Разбираем общую тему — границы, тревогу, отношения с телом — через разговор и короткие практики.</p>
+      <div class="service-card__meta">
+        <span>от 3 500 ₽</span><span class="dot">·</span><span>онлайн и очно</span>
+      </div>
+      <a href="#contact" class="service-card__link">Узнать про ближайшую группу →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-card__icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="11" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M5 27c0-5.5 4.9-9.5 11-9.5s11 4 11 9.5" stroke="currentColor" stroke-width="1.5"/></svg>
+      </div>
+      <h3>Персональные консультации</h3>
+      <p>Индивидуальная работа 1:1 — онлайн или очно. Для точечных запросов и тех, кому важна полная конфиденциальность темпа.</p>
+      <div class="service-card__meta">
+        <span>от 7 000 ₽</span><span class="dot">·</span><span>60–90 минут</span>
+      </div>
+      <a href="#contact" class="service-card__link">Записаться на сессию →</a>
+    </article>
+
+    <article class="service-card">
+      <div class="service-card__icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M5 16 16 6l11 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 14v12h16V14" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M13 26v-7h6v7" stroke="currentColor" stroke-width="1.5"/></svg>
+      </div>
+      <h3>Ретриты в домах</h3>
+      <p>Выездные программы 3–7 дней в тихих местах: практики, тишина, общий стол и природа вместо городского шума.</p>
+      <div class="service-card__meta">
+        <span>от 45 000 ₽</span><span class="dot">·</span><span>3–7 дней</span>
+      </div>
+      <a href="#retreat" class="service-card__link">Посмотреть программу →</a>
+    </article>
+
+    <article class="service-card service-card--accent">
+      <div class="service-card__icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M16 4v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M16 4v9M9 4v9M23 4v9M6 13h20l-2 4H8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 17v9M16 17v9M23 17v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div>
+      <h3>Стояние на гвоздях</h3>
+      <p>Телесная практика на работу со страхом и опорой. Проводится индивидуально и в группе — под полным контролем и инструктажем.</p>
+      <div class="service-card__meta">
+        <span>от 4 000 ₽</span><span class="dot">·</span><span>индивидуально и в группе</span>
+      </div>
+      <a href="#contact" class="service-card__link">Записаться на практику →</a>
+    </article>
+  </div>
+</section>
+
+<!-- RETREAT FEATURE -->
+<section class="retreat" id="retreat">
+  <div class="retreat__card">
+    <div class="retreat__info">
+      <p class="eyebrow eyebrow--light">Ближайший выезд</p>
+      <h2 class="retreat__title">«Тишина внутри»</h2>
+      <p class="retreat__date">12–18 августа · дом в горах, Алтай</p>
+      <p class="retreat__desc">Шесть дней без телефона, городского шума и спешки. Утренние практики, работа с дыханием, стояние на гвоздях у костра и вечерние круги — для тех, кому нужно остановиться, чтобы услышать себя.</p>
+      <ul class="retreat__list">
+        <li>Проживание и питание включены</li>
+        <li>Группа до 12 человек</li>
+        <li>Осталось 4 места</li>
+      </ul>
+      <a href="#contact" class="btn btn--primary">Забронировать место</a>
+    </div>
+    <div class="retreat__media" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about__media" aria-hidden="true"></div>
+  <div class="about__text">
+    <p class="eyebrow">Обо мне</p>
+    <h2>Я не учу<span class="ital"> избегать боль</span> — я учу через неё проходить</h2>
+    <svg class="breath-line" viewBox="0 0 220 24" fill="none" aria-hidden="true">
+      <path d="M2 12C20 2, 38 2, 56 12C74 22, 92 22, 110 12C128 2, 146 2, 164 12C182 22, 200 22, 218 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <p>Девять лет назад я сама пришла в практику из выгорания и тревоги — без претензии на готовый ответ, с одним честным вопросом: как жить в собственном теле, а не рядом с ним.</p>
+    <p>Сегодня я провожу консультации и ретриты, использую телесные практики как инструмент, а не как зрелище. Стояние на гвоздях — это не трюк, а способ встретиться со страхом лицом к лицу и обнаружить, что вы устойчивее, чем думали.</p>
+    <a href="#contact" class="link-arrow">Записаться на знакомство →</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="section__head">
+    <p class="eyebrow">Отзывы</p>
+    <h2>Что говорят<span class="ital"> после</span></h2>
+  </div>
+  <div class="reviews__grid">
+    <figure class="review-card">
+      <blockquote>«Поехала на ретрит из любопытства, уехала с другим отношением к собственным границам. Простой быт и тишина сделали больше, чем год терапии».</blockquote>
+      <figcaption>Марина, 34 года — ретрит «Тишина внутри»</figcaption>
+    </figure>
+    <figure class="review-card">
+      <blockquote>«Стояла на гвоздях и плакала — не от боли, а от того, что наконец почувствовала пол под ногами. Звучит странно, но это правда сработало».</figcaption>
+      <figcaption>Олег, 41 год — практика стояния на гвоздях</figcaption>
+    </figure>
+    <figure class="review-card">
+      <blockquote>«Персональные встречи дали то, что не получалось в группе — пространство без оглядки на других. Спокойный, очень внимательный формат».</blockquote>
+      <figcaption>Дина, 29 лет — персональные консультации</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact__inner">
+    <p class="eyebrow eyebrow--light">Первый шаг</p>
+    <h2 class="contact__title">Готовы начать?</h2>
+    <p class="contact__sub">Расскажите немного о себе — отвечу в течение дня и подскажу, какой формат подойдёт лучше.</p>
+    <form class="contact__form" id="leadForm">
+      <div class="field">
+        <input type="text" id="name" name="name" placeholder=" " required>
+        <label for="name">Ваше имя</label>
+      </div>
+      <div class="field">
+        <input type="tel" id="phone" name="phone" placeholder=" " required>
+        <label for="phone">Телефон или telegram</label>
+      </div>
+      <div class="field">
+        <select id="interest" name="interest" required>
+          <option value="" disabled selected hidden></option>
+          <option value="group">Групповая консультация</option>
+          <option value="personal">Персональная консультация</option>
+          <option value="retreat">Ретрит</option>
+          <option value="nails">Стояние на гвоздях</option>
+        </select>
+        <label for="interest" class="select-label">Что интересует</label>
+      </div>
+      <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+      <p class="contact__note" id="formNote">Без спама. Только ответ от меня лично.</p>
+      <a href="https://t.me/gardener_of_men" target="_blank" rel="noopener" class="contact__telegram">или напишите сразу в Telegram — @gardener_of_men</a>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>Дарья Агафонова © 2026</span>
+  <div class="footer__social">
+    <a href="https://t.me/gardener_of_men" aria-label="Telegram" target="_blank" rel="noopener">Telegram</a>
+    <a href="#" aria-label="Instagram">Instagram</a>
+    <a href="#" aria-label="YouTube">YouTube</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
